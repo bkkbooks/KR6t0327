@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0327/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0327/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0327_001-T.yaml, hash: 'sha256:1e8e727743662fcb93294f7a2ec0bc35b6f813d12a00459b11418a4535dbf089'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0327_001-T.markers.yaml, hash: 'sha256:20f3d05d671f83f82f24afacf48f1e88fffab21583d1fda76c04af663f2bde4c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 12619
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0327_T_001-0371a03.h.1
+    span:
+    - body
+    - 0
+    - 12619
+  label: 修業要決
+  type: section
+  level: 2
+metadata:
+  title: 修業要決
+  identifiers:
+    krp: KR6t0327
+    canon: T
+    vol: '83'
+    'no': '2621'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0327.xml
+  edition:
+    short: T
+hash: sha256:e041d5976b040b361b4a3f4d5b25e59b40a4ab960ae7fef36457e32c7429b073
